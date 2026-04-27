@@ -1,0 +1,34 @@
+.button {
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 150ms ease, box-shadow 150ms ease;
+}
+
+.button:hover {
+  background: #4338ca;
+  box-shadow: var(--shadow-md);
+}
+
+.card {
+  background: var(--color-card);
+  padding: var(--card-padding);       
+  border-radius: var(--card-radius);
+  border-radius: var(--radius);
+  --card-padding: var(--spacing-md);
+  --card-radius: var(--radius);
+}
+
+.badge {
+  padding: var(--spacing-sm);
+  border-radius: var(--radius);
+  font-size: 12px;
+}
+
+.badge.error {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+}
